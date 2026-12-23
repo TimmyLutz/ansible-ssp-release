@@ -1,4 +1,5 @@
-# Ansible-SSP – Releases
+# Ops Portal – Releases
 
-Windows-Setup des Ansible Self-Service-Portals und Executor-Paket fuer den Ansible-Server.
+Windows-Setup des Ops Portals (Self-Service für Ansible). Den Ansible-Server richtet das Portal selbst ein.
+
 Software von Lutz Consulting AG, https://lutz.consulting
